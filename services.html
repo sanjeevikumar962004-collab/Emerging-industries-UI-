@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | Stackly Renewable Energy</title>
+    <meta name="description" content="Comprehensive renewable energy services tailored for residential, commercial, and industrial clients. From initial audit to final implementation.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Preloader Overlay -->
+    <div id="preloader" style="position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background-color: #05261b; display: flex; flex-direction: column; align-items: center; justify-content: center; z-index: 999999; transition: opacity 0.6s ease, visibility 0.6s ease; opacity: 1; visibility: visible;">
+        <style>
+            @keyframes preloader-pulse {
+                0%, 100% { transform: scale(0.95); opacity: 0.8; filter: drop-shadow(0 0 8px rgba(16,185,129,0.3)); }
+                50% { transform: scale(1.05); opacity: 1; filter: drop-shadow(0 0 20px rgba(16,185,129,0.7)); }
+            }
+            .preloader-glow { animation: preloader-pulse 2s infinite ease-in-out; }
+            body.preloader-active { overflow: hidden !important; width: 100vw; height: 100vh; }
+        </style>
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 24px;">
+            <img src="images/green logo.webp" alt="Stackly Logo" class="preloader-glow" style="height: 48px;">
+            <div style="width: 160px; height: 3px; background: rgba(255,255,255,0.08); border-radius: 4px; overflow: hidden; position: relative;">
+                <div id="preloader-bar" style="width: 0%; height: 100%; background: #10b981; position: absolute; left: 0; top: 0; transition: width 0.15s ease;"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header class="site-header" id="header">
+        <div class="container header-container">
+            <a href="index.html" class="brand-logo">
+                <img src="images/green logo.webp" alt="Stackly Renewable Energy Logo" class="logo-img">
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+                    <li class="nav-item"><a href="services.html" class="nav-link active">Services</a></li>
+                    <li class="nav-item"><a href="solutions.html" class="nav-link">Solutions</a></li>
+                    <li class="nav-item"><a href="industries.html" class="nav-link">Industries</a></li>
+                    <li class="nav-item"><a href="projects.html" class="nav-link">Projects</a></li>
+                    <li class="nav-item"><a href="resources.html" class="nav-link">Resources</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="nav-mobile-cta">
+                    <a href="login.html" class="btn btn-primary btn-full">Login</a>
+                </div>
+            </nav>
+
+            <div class="header-actions">
+                <button class="search-btn" id="searchToggle" aria-label="Search">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </button>
+                <a href="login.html" class="btn btn-primary btn-sm">Login</a>
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Search Modal Overlay -->
+    <div class="search-modal" id="searchModal">
+        <div class="search-modal-content">
+            <input type="text" placeholder="Search renewable solutions, services..." id="searchInput">
+            <button class="close-search" id="closeSearch">&times;</button>
+        </div>
+    </div>
+
+    <main>
+        <!-- Services Hero Section -->
+        <section class="about-hero">
+            <div class="hero-bg-wrapper">
+                <img src="images/services hero.webp" alt="Services Hero Background" class="hero-bg-img">
+                <div class="hero-gradient-overlay" style="background: rgba(0,0,0,0.5);"></div>
+            </div>
+            <div class="container hero-container" style="align-items: center;">
+                <div class="hero-content">
+                    <h1 class="hero-title" style="color: #ffffff; margin-bottom: 0;">Services</h1>
+                </div>
+            </div>
+        </section>
+
+        <!-- Comprehensive Renewable Energy Solutions Section -->
+        <section class="services-section" style="padding: 90px 0;">
+            <div class="container">
+                <div class="services-header-centered">
+                    <h2 class="services-header-title">Comprehensive Renewable Energy Solutions</h2>
+                    <p class="services-header-desc">
+                        We provide a wide range of sustainable energy services tailored to meet the unique needs of residential, commercial, and industrial clients. From initial audit to final implementation and maintenance, we ensure efficiency at every step.
+                    </p>
+                </div>
+
+                <div class="services-grid" style="grid-template-columns: repeat(4, 1fr); gap: 24px;">
+                    <!-- Card 1: Solar Energy Solutions -->
+                    <div class="service-card">
+                        <div class="service-icon-badge icon-orange">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="5"></circle>
+                                <line x1="12" y1="1" x2="12" y2="3"></line>
+                                <line x1="12" y1="21" x2="12" y2="23"></line>
+                                <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                                <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                                <line x1="1" y1="12" x2="3" y2="12"></line>
+                                <line x1="21" y1="12" x2="23" y2="12"></line>
+                                <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                                <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                            </svg>
+                        </div>
+                        <h3 class="service-card-title">Solar Energy Solutions</h3>
+                        <p class="service-card-desc">End-to-end solar solutions for industrial and commercial establishments.</p>
+                        <a href="index.html#solar" class="service-explore-link">Explore <span class="arrow">&rarr;</span></a>
+                    </div>
+
+                    <!-- Card 2: Wind Energy Solutions -->
+                    <div class="service-card">
+                        <div class="service-icon-badge icon-blue">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M9.59 4.59A5 5 0 1 1 11 8H2m10.59 11.41A5 5 0 1 1 14 16H2m15.73-8.27A5 5 0 1 1 18 12H2"></path>
+                            </svg>
+                        </div>
+                        <h3 class="service-card-title">Wind Energy Solutions</h3>
+                        <p class="service-card-desc">Harnessing wind power for a cleaner and sustainable future for communities.</p>
+                        <a href="index.html#wind" class="service-explore-link">Explore <span class="arrow">&rarr;</span></a>
+                    </div>
+
+                    <!-- Card 3: Energy Storage Solutions -->
+                    <div class="service-card">
+                        <div class="service-icon-badge icon-green">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                                <line x1="6" y1="11" x2="6" y2="17"></line>
+                                <line x1="10" y1="14" x2="14" y2="14"></line>
+                                <line x1="18" y1="11" x2="18" y2="17"></line>
+                            </svg>
+                        </div>
+                        <h3 class="service-card-title">Energy Storage Solutions</h3>
+                        <p class="service-card-desc">Advanced battery storage systems for energy independence and reliability.</p>
+                        <a href="index.html#solutions" class="service-explore-link">Explore <span class="arrow">&rarr;</span></a>
+                    </div>
+
+                    <!-- Card 4: Energy Management -->
+                    <div class="service-card">
+                        <div class="service-icon-badge icon-cyan">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
+                                <polyline points="17 6 23 6 23 12"></polyline>
+                            </svg>
+                        </div>
+                        <h3 class="service-card-title">Energy Management</h3>
+                        <p class="service-card-desc">Smart monitoring and management for maximum efficiency and cost savings.</p>
+                        <a href="index.html#solutions" class="service-explore-link">Explore <span class="arrow">&rarr;</span></a>
+                    </div>
+
+                    <!-- Card 5: Energy Audit -->
+                    <div class="service-card">
+                        <div class="service-icon-badge icon-amber">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                <polyline points="14 2 14 8 20 8"></polyline>
+                                <line x1="16" y1="13" x2="8" y2="13"></line>
+                                <line x1="16" y1="17" x2="8" y2="17"></line>
+                                <polyline points="10 9 9 9 8 9"></polyline>
+                            </svg>
+                        </div>
+                        <h3 class="service-card-title">Energy Audit</h3>
+                        <p class="service-card-desc">Detailed evaluation of energy consumption patterns and improvement areas.</p>
+                        <a href="index.html#services" class="service-explore-link">Explore <span class="arrow">&rarr;</span></a>
+                    </div>
+
+                    <!-- Card 6: EV Charging Infra -->
+                    <div class="service-card">
+                        <div class="service-icon-badge icon-teal">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="service-card-title">EV Charging Infra</h3>
+                        <p class="service-card-desc">Scalable electric vehicle charging stations for homes and businesses.</p>
+                        <a href="index.html#services" class="service-explore-link">Explore <span class="arrow">&rarr;</span></a>
+                    </div>
+
+                    <!-- Card 7: Maintenance & AMC -->
+                    <div class="service-card">
+                        <div class="service-icon-badge icon-red">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="service-card-title">Maintenance & AMC</h3>
+                        <p class="service-card-desc">Regular maintenance and support to ensure peak system performance.</p>
+                        <a href="contact.html" class="service-explore-link">Explore <span class="arrow">&rarr;</span></a>
+                    </div>
+
+                    <!-- Card 8: Carbon Consulting -->
+                    <div class="service-card">
+                        <div class="service-icon-badge icon-mint">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path>
+                                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path>
+                            </svg>
+                        </div>
+                        <h3 class="service-card-title">Carbon Consulting</h3>
+                        <p class="service-card-desc">Helping organizations measure and reduce their total carbon footprint.</p>
+                        <a href="contact.html" class="service-explore-link">Explore <span class="arrow">&rarr;</span></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Global Impact That Matters Section -->
+        <section class="global-impact-section">
+            <div class="container global-impact-container">
+                <div class="global-impact-content">
+                    <h2 class="global-impact-title">Global Impact That Matters</h2>
+                    <p class="global-impact-desc">
+                        Our commitment to the planet is measurable. Through technological precision and large-scale implementation, we are reshaping the energy landscape.
+                    </p>
+                    
+                    <div class="global-impact-stats">
+                        <div class="impact-stat-item">
+                            <span class="impact-stat-num">1M+</span>
+                            <span class="impact-stat-label">TONS OF CO2 OFFSET</span>
+                        </div>
+                        <div class="impact-stat-item">
+                            <span class="impact-stat-num">500+</span>
+                            <span class="impact-stat-label">LARGE-SCALE PROJECTS</span>
+                        </div>
+                        <div class="impact-stat-item">
+                            <span class="impact-stat-num">85%</span>
+                            <span class="impact-stat-label">EFFICIENCY RATING</span>
+                        </div>
+                        <div class="impact-stat-item">
+                            <span class="impact-stat-num">24/7</span>
+                            <span class="impact-stat-label">RELIABLE MONITORING</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="global-impact-image-wrapper">
+                    <img src="images/global impact that matters.webp" alt="Solar arrays over green farmland" class="global-impact-img">
+                    <div class="impact-quote-card">
+                        <p class="impact-quote-text">
+                            "Leading the charge in planetary stewardship through clean energy innovation."
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Infrastructure Showcase Section -->
+        <section class="infrastructure-section" id="projects">
+            <div class="container">
+                <div class="infrastructure-header">
+                    <h2 class="infrastructure-title">Infrastructure Showcase</h2>
+                    <p class="infrastructure-desc">Global impact across continents and climates.</p>
+                </div>
+                <div class="infrastructure-grid">
+                    <div class="infra-card">
+                        <img src="images/helix singapore.webp" alt="Helix Core Microgrid">
+                        <div class="infra-card-content">
+                            <span class="infra-location">SINGAPORE</span>
+                            <h3 class="infra-name">Helix Core Microgrid</h3>
+                        </div>
+                    </div>
+                    <div class="infra-card">
+                        <img src="images/wind up norway.webp" alt="Borealis Wind Hub">
+                        <div class="infra-card-content">
+                            <span class="infra-location">NORWAY</span>
+                            <h3 class="infra-name">Borealis Wind Hub</h3>
+                        </div>
+                    </div>
+                    <div class="infra-card">
+                        <img src="images/solar data campus usa.webp" alt="Solara Data Campus">
+                        <div class="infra-card-content">
+                            <span class="infra-location">USA</span>
+                            <h3 class="infra-name">Solara Data Campus</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="bottom-cta-section" id="contact">
+            <div class="container">
+                <div class="bottom-cta-card">
+                    <h2 class="cta-title">Ready to Switch to Green Energy?</h2>
+                    <p class="cta-desc">Contact our experts for a customized plan that fits your energy needs and budget.</p>
+                    <div class="cta-actions">
+                        <a href="contact.html" class="btn btn-primary">Request Consultation</a>
+                        <a href="contact.html" class="btn btn-secondary">Get Free Quote</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <img src="images/green logo.webp" alt="Stackly Renewable Energy Logo">
+                    </a>
+                    <p class="footer-desc">
+                        Leading the transition to a sustainable future through innovative renewable energy solutions for home and industry.
+                    </p>
+                    <div class="footer-socials">
+                        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+                        <a href="#" aria-label="X (Twitter)"><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l11.733 16h4.267l-11.733 -16z"></path><path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"></path></svg></a>
+                        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+                        <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="solutions.html">Solutions</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <li><a href="index.html#projects">Our Projects</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html#solar">Solar Installation</a></li>
+                        <li><a href="index.html#wind">Wind Power</a></li>
+                        <li><a href="index.html#services">Energy Audits</a></li>
+                        <li><a href="index.html#services">EV Charging</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Newsletter</h4>
+                    <p class="footer-desc">Stay updated with latest trends in renewable energy.</p>
+                    <form class="newsletter-form-inline" onsubmit="event.preventDefault();">
+                        <input type="email" placeholder="Email address" required>
+                        <button type="submit" class="submit-btn">
+                            <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Stackly Renewable Energy. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#privacy">Privacy Policy</a>
+                    <a href="#terms">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="validation.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

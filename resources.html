@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resources | Stackly Renewable Energy</title>
+    <meta name="description" content="Read expert insights, whitepapers, blogs, and case studies on renewable energy adoption, solar innovation, and grid technology.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Preloader Overlay -->
+    <div id="preloader" style="position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background-color: #05261b; display: flex; flex-direction: column; align-items: center; justify-content: center; z-index: 999999; transition: opacity 0.6s ease, visibility 0.6s ease; opacity: 1; visibility: visible;">
+        <style>
+            @keyframes preloader-pulse {
+                0%, 100% { transform: scale(0.95); opacity: 0.8; filter: drop-shadow(0 0 8px rgba(16,185,129,0.3)); }
+                50% { transform: scale(1.05); opacity: 1; filter: drop-shadow(0 0 20px rgba(16,185,129,0.7)); }
+            }
+            .preloader-glow { animation: preloader-pulse 2s infinite ease-in-out; }
+            body.preloader-active { overflow: hidden !important; width: 100vw; height: 100vh; }
+        </style>
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 24px;">
+            <img src="images/green logo.webp" alt="Stackly Logo" class="preloader-glow" style="height: 48px;">
+            <div style="width: 160px; height: 3px; background: rgba(255,255,255,0.08); border-radius: 4px; overflow: hidden; position: relative;">
+                <div id="preloader-bar" style="width: 0%; height: 100%; background: #10b981; position: absolute; left: 0; top: 0; transition: width 0.15s ease;"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header class="site-header" id="header">
+        <div class="container header-container">
+            <a href="index.html" class="brand-logo">
+                <img src="images/green logo.webp" alt="Stackly Renewable Energy Logo" class="logo-img">
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+                    <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+                    <li class="nav-item"><a href="solutions.html" class="nav-link">Solutions</a></li>
+                    <li class="nav-item"><a href="industries.html" class="nav-link">Industries</a></li>
+                    <li class="nav-item"><a href="projects.html" class="nav-link">Projects</a></li>
+                    <li class="nav-item"><a href="resources.html" class="nav-link active">Resources</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="nav-mobile-cta">
+                    <a href="login.html" class="btn btn-primary btn-full">Login</a>
+                </div>
+            </nav>
+
+            <div class="header-actions">
+                <button class="search-btn" id="searchToggle" aria-label="Search">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </button>
+                <a href="login.html" class="btn btn-primary btn-sm">Login</a>
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Search Modal Overlay -->
+    <div class="search-modal" id="searchModal">
+        <div class="search-modal-content">
+            <input type="text" placeholder="Search renewable solutions, services..." id="searchInput">
+            <button class="close-search" id="closeSearch">&times;</button>
+        </div>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="about-hero">
+            <div class="hero-bg-wrapper">
+                <img src="images/services hero.webp" alt="Resources Hero Background" class="hero-bg-img">
+                <div class="hero-gradient-overlay" style="background: rgba(0,0,0,0.55);"></div>
+            </div>
+            <div class="container hero-container" style="align-items: center;">
+                <div class="hero-content">
+                    <h1 class="hero-title" style="color: #ffffff; margin-bottom: 0;">Resources</h1>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Content & Sidebar Layout -->
+        <section style="padding: 90px 0; background-color: var(--color-bg-alt);">
+            <div class="container">
+                <div class="resources-layout">
+                    
+                    <!-- Left: Main Article Content -->
+                    <article class="resources-main-content">
+                        <div class="article-badges">
+                            <span class="article-badge badge-innovation">Solar Innovation</span>
+                            <span class="article-badge badge-meta">October 24, 2026</span>
+                            <span class="article-badge badge-meta">5 Min Read</span>
+                        </div>
+
+                        <h1 class="article-title">The Future of Solar Energy in India</h1>
+                        
+                        <p class="article-p">
+                            As India accelerates its transition towards renewable energy, solar power stands at the forefront of this monumental shift. This deep dive explores the technological advancements, policy frameworks, and sheer scale of adoption driving the subcontinent's clean energy revolution.
+                        </p>
+                        
+                        <p class="article-p">
+                            India's geography, with its vast tracts of land receiving substantial sunlight year-round, positions it uniquely to harness solar energy on an unprecedented scale. Recent years have seen exponential growth, shifting solar from a supplementary power source to a central pillar of national energy security.
+                        </p>
+
+                        <h2 class="article-h2">Technological Leaps in Photovoltaics</h2>
+                        
+                        <p class="article-p">
+                            The rapid decline in the levelized cost of energy (LCOE) for solar is largely driven by advancements in photovoltaic (PV) technology. Monocrystalline PERC (Passivated Emitter and Rear Cell) panels have become the industry standard, offering higher efficiencies and better performance in low-light conditions compared to older polycrystalline models.
+                        </p>
+
+                        <ul class="article-list">
+                            <li class="article-list-item">
+                                <strong>Bifacial Solar Panels:</strong> Capturing sunlight from both sides, increasing yield by up to 20% in utility-scale deployments.
+                            </li>
+                            <li class="article-list-item">
+                                <strong>Tracking Systems:</strong> Single and dual-axis trackers that follow the sun's trajectory, optimizing energy capture throughout the day.
+                            </li>
+                            <li class="article-list-item">
+                                <strong>Inverter Efficiency:</strong> Smarter, grid-tied string inverters that manage power distribution dynamically.
+                            </li>
+                        </ul>
+
+                        <!-- Callout box -->
+                        <div class="technical-insight-box">
+                            <h4 class="insight-box-title">Technical Insight: Grid Integration</h4>
+                            <p class="insight-box-body">
+                                The integration of intermittent solar power into the national grid requires robust energy storage solutions, smart grid infrastructure, and real-time management. Battery Energy Storage Systems (BESS), primarily lithium-ion, are crucial for load balancing and providing consistent power during peak evening demand.
+                            </p>
+                        </div>
+
+                        <h2 class="article-h2">Policy and Infrastructure Momentum</h2>
+                        
+                        <p class="article-p">
+                            Government initiatives, such as the ambitious target of 500 GW of non-fossil fuel capacity by 2030, provide the necessary legislative framework. Solar parks—massive, centralized installations—are being developed rapidly, circumventing land acquisition hurdles for individual developers by offering 'plug-and-play' infrastructure.
+                        </p>
+
+                        <img src="images/our vision.webp" alt="Engineers installing solar panels on rooftop" class="article-img">
+
+                        <p class="article-p">
+                            The future hinges on overcoming current supply chain dependencies by boosting domestic manufacturing of solar cells and modules under schemes like the Production Linked Incentive (PLI).
+                        </p>
+                    </article>
+
+                    <!-- Right: Sidebar Widgets -->
+                    <aside class="resources-sidebar">
+                        
+                        <!-- Widget 1: Expert Insights -->
+                        <div class="sidebar-widget">
+                            <h3 class="widget-title">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                                </svg>
+                                Expert Insights
+                            </h3>
+                            <p class="sidebar-quote">
+                                "The transition we are witnessing is not just about replacing coal with solar; it's about fundamentally redesigning our energy architecture for resilience and infinite sustainability."
+                            </p>
+                            <p class="sidebar-author">— Dr. Elena Thorne, CEO & Chief Energy Analyst</p>
+                            
+                            <h4 style="font-size: 0.85rem; font-weight: 700; color: var(--color-primary-dark); text-transform: uppercase; letter-spacing: 0.05em;">Key Takeaways</h4>
+                            <ul class="takeaways-list">
+                                <li class="takeaways-item">India targets 500 GW non-fossil capacity by 2030.</li>
+                                <li class="takeaways-item">Bifacial panels increase yield by up to 20%.</li>
+                                <li class="takeaways-item">Domestic manufacturing is rapidly scaling up.</li>
+                            </ul>
+                        </div>
+
+                        <!-- Widget 2: EcoVolt's Impact in India -->
+                        <div class="sidebar-widget sidebar-impact-widget">
+                            <h3 class="widget-title">EcoVolt's Impact in India</h3>
+                            <p class="sidebar-impact-desc">
+                                We are actively contributing to India's solar mission by deploying high-efficiency commercial rooftop and utility-scale solutions.
+                            </p>
+                            
+                            <div class="sidebar-impact-stats">
+                                <div class="sidebar-impact-stat">
+                                    <div class="sidebar-impact-num">150+</div>
+                                    <div class="sidebar-impact-label">MW Installed</div>
+                                </div>
+                                <div class="sidebar-impact-stat">
+                                    <div class="sidebar-impact-num">2.5M</div>
+                                    <div class="sidebar-impact-label">Tons CO2 Reduced</div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </aside>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Resources Section from homepage (Dark green variant) -->
+        <section class="resources-section resources-dark-theme" id="resources">
+            <div class="container">
+                
+                <div class="resources-filters">
+                    <button class="filter-btn active">Blog</button>
+                    <button class="filter-btn">Case Studies</button>
+                    <button class="filter-btn">Whitepapers</button>
+                    <button class="filter-btn">Webinars</button>
+                    <button class="filter-btn">FAQs</button>
+                </div>
+
+                <div class="resources-grid">
+                    <!-- Card 1 -->
+                    <div class="resource-card">
+                        <img src="images/future of solar energy india.webp" alt="Future of Solar Energy in India">
+                        <div class="resource-content">
+                            <h3 class="resource-title">Future of Solar Energy in India</h3>
+                            <p class="resource-desc">Exploring the roadmap for solar adoption and technological advancements shaping the Indian energy landscape.</p>
+                            <a href="resources.html" class="resource-link">Explore &rarr;</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Card 2 -->
+                    <div class="resource-card">
+                        <img src="images/hoe energy storage works.webp" alt="How Energy Storage Works">
+                        <div class="resource-content">
+                            <h3 class="resource-title">How Energy Storage Works</h3>
+                            <p class="resource-desc">A comprehensive guide on battery technologies and their role in balancing the renewable grid.</p>
+                            <a href="resources.html" class="resource-link">Explore &rarr;</a>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="resource-card">
+                        <img src="images/benefits of net mattering.webp" alt="Benefits of Net Metering">
+                        <div class="resource-content">
+                            <h3 class="resource-title">Benefits of Net Metering</h3>
+                            <p class="resource-desc">Understand how you can save on electricity bills by feeding excess power back into the utility grid.</p>
+                            <a href="resources.html" class="resource-link">Explore &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="resources-cta">
+                    <a href="resources.html" class="btn btn-secondary">View All Resources</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="bottom-cta-section" id="contact">
+            <div class="container">
+                <div class="bottom-cta-card">
+                    <h2 class="cta-title">Ready to Switch to Green Energy?</h2>
+                    <p class="cta-desc">Contact our experts for a customized plan that fits your energy needs and budget.</p>
+                    <div class="cta-actions">
+                        <a href="contact.html" class="btn btn-primary">Request Consultation</a>
+                        <a href="contact.html" class="btn btn-secondary">Get Free Quote</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <img src="images/green logo.webp" alt="Stackly Renewable Energy Logo">
+                    </a>
+                    <p class="footer-desc">
+                        Leading the transition to a sustainable future through innovative renewable energy solutions for home and industry.
+                    </p>
+                    <div class="footer-socials">
+                        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+                        <a href="#" aria-label="X (Twitter)"><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l11.733 16h4.267l-11.733 -16z"></path><path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"></path></svg></a>
+                        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+                        <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="solutions.html">Solutions</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <li><a href="index.html#projects">Our Projects</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html#solar">Solar Installation</a></li>
+                        <li><a href="index.html#wind">Wind Power</a></li>
+                        <li><a href="index.html#services">Energy Audits</a></li>
+                        <li><a href="index.html#services">EV Charging</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Newsletter</h4>
+                    <p class="footer-desc">Stay updated with latest trends in renewable energy.</p>
+                    <form class="newsletter-form-inline" onsubmit="event.preventDefault();">
+                        <input type="email" placeholder="Email address" required>
+                        <button type="submit" class="submit-btn">
+                            <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Stackly Renewable Energy. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#privacy">Privacy Policy</a>
+                    <a href="#terms">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS script for category filters -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const filterButtons = document.querySelectorAll('.resources-filters .filter-btn');
+            filterButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    button.classList.add('active');
+                });
+            });
+        });
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="validation.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

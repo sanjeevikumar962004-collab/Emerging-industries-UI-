@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Not Found | Stackly Renewable Energy</title>
+    <meta name="description" content="The page you are looking for took a different route. Let Stackly guide you back to our renewable energy homepage, solutions or services.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Preloader Overlay -->
+    <div id="preloader" style="position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background-color: #05261b; display: flex; flex-direction: column; align-items: center; justify-content: center; z-index: 999999; transition: opacity 0.6s ease, visibility 0.6s ease; opacity: 1; visibility: visible;">
+        <style>
+            @keyframes preloader-pulse {
+                0%, 100% { transform: scale(0.95); opacity: 0.8; filter: drop-shadow(0 0 8px rgba(16,185,129,0.3)); }
+                50% { transform: scale(1.05); opacity: 1; filter: drop-shadow(0 0 20px rgba(16,185,129,0.7)); }
+            }
+            .preloader-glow { animation: preloader-pulse 2s infinite ease-in-out; }
+            body.preloader-active { overflow: hidden !important; width: 100vw; height: 100vh; }
+        </style>
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 24px;">
+            <img src="images/green logo.webp" alt="Stackly Logo" class="preloader-glow" style="height: 48px;">
+            <div style="width: 160px; height: 3px; background: rgba(255,255,255,0.08); border-radius: 4px; overflow: hidden; position: relative;">
+                <div id="preloader-bar" style="width: 0%; height: 100%; background: #10b981; position: absolute; left: 0; top: 0; transition: width 0.15s ease;"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header class="site-header" id="header">
+        <div class="container header-container">
+            <a href="index.html" class="brand-logo">
+                <img src="images/green logo.webp" alt="Stackly Renewable Energy Logo" class="logo-img">
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+                    <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+                    <li class="nav-item"><a href="solutions.html" class="nav-link">Solutions</a></li>
+                    <li class="nav-item"><a href="industries.html" class="nav-link">Industries</a></li>
+                    <li class="nav-item"><a href="projects.html" class="nav-link">Projects</a></li>
+                    <li class="nav-item"><a href="resources.html" class="nav-link">Resources</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="nav-mobile-cta">
+                    <a href="login.html" class="btn btn-primary btn-full">Login</a>
+                </div>
+            </nav>
+
+            <div class="header-actions">
+                <button class="search-btn" id="searchToggle" aria-label="Search">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </button>
+                <a href="login.html" class="btn btn-primary btn-sm">Login</a>
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Search Modal Overlay -->
+    <div class="search-modal" id="searchModal">
+        <div class="search-modal-content">
+            <input type="text" placeholder="Search renewable solutions, services..." id="searchInput">
+            <button class="close-search" id="closeSearch">&times;</button>
+        </div>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="error-hero">
+            <div class="container">
+                <div class="error-hero-container">
+                    
+                    <!-- Left: Error Details -->
+                    <div>
+                        <span class="error-tag">Oops! Page not found</span>
+                        <h1 class="error-code">404</h1>
+                        <h2 class="error-title">Looks like this page took a different route.</h2>
+                        <p class="error-desc">The page you're looking for might have been moved, deleted, or never existed. But don't worry — we'll help you get back on track.</p>
+                        <div class="error-actions">
+                            <a href="index.html" class="btn btn-primary">Go Back Home</a>
+                            <a href="solutions.html" class="btn btn-secondary" style="border: 2px solid var(--color-accent); color: var(--color-accent); background-color: transparent;">Explore Our Solutions</a>
+                        </div>
+                    </div>
+
+                    <!-- Right: Signpost Graphic -->
+                    <div>
+                        <div class="signpost-graphic">
+                            <div class="signpost-post"></div>
+                            
+                            <!-- Sign 1: Home (Points Left) -->
+                            <a href="index.html" class="sign-board sign-board-1 sign-left">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                                    <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                                </svg>
+                                Home
+                            </a>
+
+                            <!-- Sign 2: Services (Points Right) -->
+                            <a href="services.html" class="sign-board sign-board-2 sign-right">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                                </svg>
+                                Services
+                            </a>
+
+                            <!-- Sign 3: Contact Us (Points Left) -->
+                            <a href="contact.html" class="sign-board sign-board-3 sign-left-2">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                                </svg>
+                                Contact Us
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Help Section (5 Quick Links) -->
+        <section class="error-links-section">
+            <div class="container">
+                <h2 class="error-links-title">Need help <span>finding</span> something?</h2>
+                <p class="error-links-subtitle">Here are some useful links to get you started.</p>
+
+                <div class="error-links-grid">
+                    <!-- Card 1: Homepage -->
+                    <a href="index.html" class="error-link-card">
+                        <div class="error-link-icon-wrapper">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                                <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                            </svg>
+                        </div>
+                        <h3 class="error-link-title">Go to Homepage</h3>
+                        <p class="error-link-desc">Back to where it all begins.</p>
+                        <span class="error-link-arrow">&rarr;</span>
+                    </a>
+
+                    <!-- Card 2: Services -->
+                    <a href="services.html" class="error-link-card">
+                        <div class="error-link-icon-wrapper">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                            </svg>
+                        </div>
+                        <h3 class="error-link-title">Our Services</h3>
+                        <p class="error-link-desc">Explore our renewable energy solutions.</p>
+                        <span class="error-link-arrow">&rarr;</span>
+                    </a>
+
+                    <!-- Card 3: Projects -->
+                    <a href="projects.html" class="error-link-card">
+                        <div class="error-link-icon-wrapper">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="error-link-title">Our Projects</h3>
+                        <p class="error-link-desc">See the impact we're building together.</p>
+                        <span class="error-link-arrow">&rarr;</span>
+                    </a>
+
+                    <!-- Card 4: Resources -->
+                    <a href="resources.html" class="error-link-card">
+                        <div class="error-link-icon-wrapper">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="error-link-title">Resources</h3>
+                        <p class="error-link-desc">Discover insights and expert knowledge.</p>
+                        <span class="error-link-arrow">&rarr;</span>
+                    </a>
+
+                    <!-- Card 5: Contact -->
+                    <a href="contact.html" class="error-link-card">
+                        <div class="error-link-icon-wrapper">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                        </div>
+                        <h3 class="error-link-title">Contact Us</h3>
+                        <p class="error-link-desc">We're here to help you.</p>
+                        <span class="error-link-arrow">&rarr;</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <img src="images/green logo.webp" alt="Stackly Renewable Energy Logo">
+                    </a>
+                    <p class="footer-desc">
+                        Leading the transition to a sustainable future through innovative renewable energy solutions for home and industry.
+                    </p>
+                    <div class="footer-socials">
+                        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+                        <a href="#" aria-label="X (Twitter)"><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l11.733 16h4.267l-11.733 -16z"></path><path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"></path></svg></a>
+                        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+                        <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="solutions.html">Solutions</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <li><a href="projects.html">Our Projects</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html#solar">Solar Installation</a></li>
+                        <li><a href="index.html#wind">Wind Power</a></li>
+                        <li><a href="index.html#services">Energy Audits</a></li>
+                        <li><a href="index.html#services">EV Charging</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Newsletter</h4>
+                    <p class="footer-desc">Stay updated with latest trends in renewable energy.</p>
+                    <form class="newsletter-form-inline" onsubmit="event.preventDefault();">
+                        <input type="email" placeholder="Email address" required>
+                        <button type="submit" class="submit-btn">
+                            <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Stackly Renewable Energy. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#privacy">Privacy Policy</a>
+                    <a href="#terms">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="validation.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

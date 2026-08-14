@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solutions | Stackly Renewable Energy</title>
+    <meta name="description" content="Smarter renewable energy solutions for residential and commercial grids. Grid-connected systems, microgrids, off-grid systems and smart energy management.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Preloader Overlay -->
+    <div id="preloader" style="position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background-color: #05261b; display: flex; flex-direction: column; align-items: center; justify-content: center; z-index: 999999; transition: opacity 0.6s ease, visibility 0.6s ease; opacity: 1; visibility: visible;">
+        <style>
+            @keyframes preloader-pulse {
+                0%, 100% { transform: scale(0.95); opacity: 0.8; filter: drop-shadow(0 0 8px rgba(16,185,129,0.3)); }
+                50% { transform: scale(1.05); opacity: 1; filter: drop-shadow(0 0 20px rgba(16,185,129,0.7)); }
+            }
+            .preloader-glow { animation: preloader-pulse 2s infinite ease-in-out; }
+            body.preloader-active { overflow: hidden !important; width: 100vw; height: 100vh; }
+        </style>
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 24px;">
+            <img src="images/green logo.webp" alt="Stackly Logo" class="preloader-glow" style="height: 48px;">
+            <div style="width: 160px; height: 3px; background: rgba(255,255,255,0.08); border-radius: 4px; overflow: hidden; position: relative;">
+                <div id="preloader-bar" style="width: 0%; height: 100%; background: #10b981; position: absolute; left: 0; top: 0; transition: width 0.15s ease;"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header class="site-header" id="header">
+        <div class="container header-container">
+            <a href="index.html" class="brand-logo">
+                <img src="images/green logo.webp" alt="Stackly Renewable Energy Logo" class="logo-img">
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+                    <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+                    <li class="nav-item"><a href="solutions.html" class="nav-link active">Solutions</a></li>
+                    <li class="nav-item"><a href="industries.html" class="nav-link">Industries</a></li>
+                    <li class="nav-item"><a href="projects.html" class="nav-link">Projects</a></li>
+                    <li class="nav-item"><a href="resources.html" class="nav-link">Resources</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="nav-mobile-cta">
+                    <a href="login.html" class="btn btn-primary btn-full">Login</a>
+                </div>
+            </nav>
+
+            <div class="header-actions">
+                <button class="search-btn" id="searchToggle" aria-label="Search">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </button>
+                <a href="login.html" class="btn btn-primary btn-sm">Login</a>
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Search Modal Overlay -->
+    <div class="search-modal" id="searchModal">
+        <div class="search-modal-content">
+            <input type="text" placeholder="Search renewable solutions, services..." id="searchInput">
+            <button class="close-search" id="closeSearch">&times;</button>
+        </div>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="about-hero">
+            <div class="hero-bg-wrapper">
+                <img src="images/solutions hero.webp" alt="Solutions Hero Background" class="hero-bg-img">
+                <div class="hero-gradient-overlay" style="background: rgba(0,0,0,0.55);"></div>
+            </div>
+            <div class="container hero-container" style="align-items: center;">
+                <div class="hero-content">
+                    <h1 class="hero-title" style="color: #ffffff; margin-bottom: 0;">Solutions</h1>
+                </div>
+            </div>
+        </section>
+
+        <!-- Comprehensive Renewable Energy Solutions Section -->
+        <section class="services-section" style="padding: 90px 0;">
+            <div class="container">
+                <div class="services-header-centered">
+                    <h2 class="services-header-title">Comprehensive Renewable Energy Solutions</h2>
+                    <p class="services-header-desc">
+                        We provide a wide range of sustainable energy services tailored to meet the unique needs of residential, commercial, and industrial clients. From initial audit to final implementation and maintenance, we ensure efficiency at every step.
+                    </p>
+                </div>
+
+                <div class="solutions-layout">
+                    <!-- Left Sidebar Tab Selector -->
+                    <div class="solutions-sidebar">
+                        <div class="solutions-sidebar-header">Smart Solutions for Every Energy Need</div>
+                        <ul class="solutions-sidebar-list">
+                            <li class="solutions-sidebar-item active" data-tab="tab-grid">
+                                <a href="javascript:void(0)" class="solutions-sidebar-link" role="button">
+                                    <span>Grid Connected Systems</span>
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                                </a>
+                            </li>
+                            <li class="solutions-sidebar-item" data-tab="tab-offgrid">
+                                <a href="javascript:void(0)" class="solutions-sidebar-link" role="button">
+                                    <span>Off-Grid Systems</span>
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                                </a>
+                            </li>
+                            <li class="solutions-sidebar-item" data-tab="tab-hybrid">
+                                <a href="javascript:void(0)" class="solutions-sidebar-link" role="button">
+                                    <span>Hybrid Systems</span>
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                                </a>
+                            </li>
+                            <li class="solutions-sidebar-item" data-tab="tab-microgrid">
+                                <a href="javascript:void(0)" class="solutions-sidebar-link" role="button">
+                                    <span>Micro Grid</span>
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                                </a>
+                            </li>
+                            <li class="solutions-sidebar-item" data-tab="tab-backup">
+                                <a href="javascript:void(0)" class="solutions-sidebar-link" role="button">
+                                    <span>Battery Backup</span>
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                                </a>
+                            </li>
+                            <li class="solutions-sidebar-item" data-tab="tab-netmetering">
+                                <a href="javascript:void(0)" class="solutions-sidebar-link" role="button">
+                                    <span>Net Metering</span>
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                                </a>
+                            </li>
+                            <li class="solutions-sidebar-item" data-tab="tab-monitoring">
+                                <a href="javascript:void(0)" class="solutions-sidebar-link" role="button">
+                                    <span>Smart Monitoring</span>
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Right Tab Content Panel -->
+                    <div class="solutions-content-panels">
+                        <!-- Tab 1: Grid Connected Systems -->
+                        <div class="solutions-content-card active" id="tab-grid">
+                            <img src="images/solar panel.webp" alt="Rooftop solar panels array" class="solutions-content-img">
+                            <div class="solutions-content-body">
+                                <h3 class="solutions-content-title">Grid Connected Solar Solutions</h3>
+                                <p class="solutions-content-desc">
+                                    Our grid-connected systems are designed to maximize your energy efficiency while maintaining a connection to the utility grid. This ensures you always have power while significantly reducing your monthly electricity costs and carbon footprint.
+                                </p>
+                                <div class="solutions-content-stats">
+                                    <div class="solutions-stat-item">
+                                        <div class="solutions-stat-val">98%</div>
+                                        <div class="solutions-stat-label">System Efficiency</div>
+                                    </div>
+                                    <div class="solutions-stat-item">
+                                        <div class="solutions-stat-val">24/7</div>
+                                        <div class="solutions-stat-label">Smart Monitoring</div>
+                                    </div>
+                                    <div class="solutions-stat-item">
+                                        <div class="solutions-stat-val">30%</div>
+                                        <div class="solutions-stat-label">Energy Savings</div>
+                                    </div>
+                                    <div class="solutions-stat-item">
+                                        <div class="solutions-stat-val">Zero</div>
+                                        <div class="solutions-stat-label">Power Downtime</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Tab 2: Off-Grid Systems -->
+                        <div class="solutions-content-card" id="tab-offgrid">
+                            <img src="images/wind mill.webp" alt="Off-grid wind turbines" class="solutions-content-img">
+                            <div class="solutions-content-body">
+                                <h3 class="solutions-content-title">Off-Grid Power Systems</h3>
+                                <p class="solutions-content-desc">
+                                    Complete energy independence. Our off-grid systems combine wind, solar, and battery storage to power remote installations, farms, or coastal homes without any reliance on utility companies.
+                                </p>
+                                <div class="solutions-content-stats">
+                                    <div class="solutions-stat-item">
+                                        <div class="solutions-stat-val">100%</div>
+                                        <div class="solutions-stat-label">Grid Independent</div>
+                                    </div>
+                                    <div class="solutions-stat-item">
+                                        <div class="solutions-stat-val">Zero</div>
+                                        <div class="solutions-stat-label">Utility Bills</div>
+                                    </div>
+                                    <div class="solutions-stat-item">
+                                        <div class="solutions-stat-val">2.5x</div>
+                                        <div class="solutions-stat-label">Battery Capacity</div>
+                                    </div>
+                                    <div class="solutions-stat-item">
+                                        <div class="solutions-stat-val">Clean</div>
+                                        <div class="solutions-stat-label">Infinite Energy</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Tab 3: Hybrid Systems -->
+                        <div class="solutions-content-card" id="tab-hybrid">
+                            <img src="images/helix singapore.webp" alt="Hybrid power installation" class="solutions-content-img">
+                            <div class="solutions-content-body">
+                                <h3 class="solutions-content-title">Hybrid Solar & Wind Systems</h3>
+                                <p class="solutions-content-desc">
+                                    Combining the best of both worlds. Hybrid systems use solar panels during peak sunlight hours and wind energy in overcast or night conditions, backed up by intelligent batteries to ensure a steady energy generation curve.
+                                </p>
+                                <div class="solutions-content-stats">
+                                    <div class="solutions-stat-item">
+                                        <div class="solutions-stat-val">95%</div>
+                                        <div class="solutions-stat-label">Load Coverage</div>
+                                    </div>
+                                    <div class="solutions-stat-item">
+                                        <div class="solutions-stat-val">Smart</div>
+                                        <div class="solutions-stat-label">Auto Switching</div>
+                                    </div>
+                                    <div class="solutions-stat-item">
+                                        <div class="solutions-stat-val">45%</div>
+                                        <div class="solutions-stat-label">Peak Reduction</div>
+                                    </div>
+                                    <div class="solutions-stat-item">
+                                        <div class="solutions-stat-val">Stable</div>
+                                        <div class="solutions-stat-label">Voltage Output</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Tab 4: Micro Grid -->
+                        <div class="solutions-content-card" id="tab-microgrid">
+                            <img src="images/eco hormonization about page.webp" alt="Microgrid central system" class="solutions-content-img">
+                            <div class="solutions-content-body">
+                                <h3 class="solutions-content-title">Localized Microgrid Solutions</h3>
+                                <p class="solutions-content-desc">
+                                    Create a self-contained local energy grid for communities, industrial complexes, or research centers. Microgrids manage local distribution, integrate multiple clean sources, and can isolate from the main grid during blackout emergencies.
+                                </p>
+                                <div class="solutions-content-stats">
+                                    <div class="solutions-stat-item">
+                                        <div class="solutions-stat-val">5MW</div>
+                                        <div class="solutions-stat-label">Capacity Limit</div>
+                                    </div>
+                                    <div class="solutions-stat-item">
+                                        <div class="solutions-stat-val">&lt;5ms</div>
+                                        <div class="solutions-stat-label">Islanding Speed</div>
+                                    </div>
+                                    <div class="solutions-stat-item">
+                                        <div class="solutions-stat-val">99.9%</div>
+                                        <div class="solutions-stat-label">Uptime Security</div>
+                                    </div>
+                                    <div class="solutions-stat-item">
+                                        <div class="solutions-stat-val">Local</div>
+                                        <div class="solutions-stat-label">Load Balancing</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Tab 5: Battery Backup -->
+                        <div class="solutions-content-card" id="tab-backup">
+                            <img src="images/hoe energy storage works.webp" alt="Industrial battery backup system" class="solutions-content-img">
+                            <div class="solutions-content-body">
+                                <h3 class="solutions-content-title">Battery Energy Storage & Backup</h3>
+                                <p class="solutions-content-desc">
+                                    Ensure operational safety during grid failures. Our high-performance lithium and flow battery banks store excess generated solar or wind power, feeding it back during peak tariff hours or system outages.
+                                </p>
+                                <div class="solutions-content-stats">
+                                    <div class="solutions-stat-item">
+                                        <div class="solutions-stat-val">LiFePO4</div>
+                                        <div class="solutions-stat-label">Safe Cell Tech</div>
+                                    </div>
+                                    <div class="solutions-stat-item">
+                                        <div class="solutions-stat-val">10ms</div>
+                                        <div class="solutions-stat-label">Transfer Speed</div>
+                                    </div>
+                                    <div class="solutions-stat-item">
+                                        <div class="solutions-stat-val">6000+</div>
+                                        <div class="solutions-stat-label">Charge Cycles</div>
+                                    </div>
+                                    <div class="solutions-stat-item">
+                                        <div class="solutions-stat-val">Peak</div>
+                                        <div class="solutions-stat-label">Shaving Option</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Tab 6: Net Metering -->
+                        <div class="solutions-content-card" id="tab-netmetering">
+                            <img src="images/benefits of net mattering.webp" alt="Net metering system dashboard" class="solutions-content-img">
+                            <div class="solutions-content-body">
+                                <h3 class="solutions-content-title">Bi-Directional Net Metering</h3>
+                                <p class="solutions-content-desc">
+                                    Feed your excess clean energy back into the municipal grid and watch your utility bills drop. Net metering registers surplus electricity sent back, earning you energy credits and ensuring a fast return on investment.
+                                </p>
+                                <div class="solutions-content-stats">
+                                    <div class="solutions-stat-item">
+                                        <div class="solutions-stat-val">Credits</div>
+                                        <div class="solutions-stat-label">Earned Daily</div>
+                                    </div>
+                                    <div class="solutions-stat-item">
+                                        <div class="solutions-stat-val">Bi-Dir</div>
+                                        <div class="solutions-stat-label">Smart Metering</div>
+                                    </div>
+                                    <div class="solutions-stat-item">
+                                        <div class="solutions-stat-val">4.2 yrs</div>
+                                        <div class="solutions-stat-label">Average Payback</div>
+                                    </div>
+                                    <div class="solutions-stat-item">
+                                        <div class="solutions-stat-val">Auto</div>
+                                        <div class="solutions-stat-label">Feed In safety</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Tab 7: Smart Monitoring -->
+                        <div class="solutions-content-card" id="tab-monitoring">
+                            <img src="images/future of solar energy india.webp" alt="Smart energy dashboard monitoring" class="solutions-content-img">
+                            <div class="solutions-content-body">
+                                <h3 class="solutions-content-title">IoT Energy Management & Monitoring</h3>
+                                <p class="solutions-content-desc">
+                                    Track production, storage, and consumption metrics in real-time. Our smart dashboards provide AI-powered consumption analytics, alert notifications, and automated reports to optimize load distribution.
+                                </p>
+                                <div class="solutions-content-stats">
+                                    <div class="solutions-stat-item">
+                                        <div class="solutions-stat-val">AI</div>
+                                        <div class="solutions-stat-label">Load Analytics</div>
+                                    </div>
+                                    <div class="solutions-stat-item">
+                                        <div class="solutions-stat-val">Realtime</div>
+                                        <div class="solutions-stat-label">Data Streams</div>
+                                    </div>
+                                    <div class="solutions-stat-item">
+                                        <div class="solutions-stat-val">99.8%</div>
+                                        <div class="solutions-stat-label">Sensor Precision</div>
+                                    </div>
+                                    <div class="solutions-stat-item">
+                                        <div class="solutions-stat-val">Cloud</div>
+                                        <div class="solutions-stat-label">Portal Access</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Powering the Future with Smart Technology Section -->
+        <section class="tech-section">
+            <div class="container">
+                <div class="tech-header">
+                    <h2 class="tech-title">Powering the Future with Smart Technology</h2>
+                    <p class="tech-desc">
+                        We leverage cutting-edge innovations in renewable energy to provide reliable, efficient, and sustainable power solutions for a better tomorrow.
+                    </p>
+                </div>
+
+                <div class="tech-grid">
+                    <!-- Tech Card 1: High Efficiency Solar Panels -->
+                    <div class="tech-card">
+                        <div class="tech-icon-badge">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                            </svg>
+                        </div>
+                        <h4 class="tech-card-title">High Efficiency Solar Panels</h4>
+                        <p class="tech-card-desc">Industry-leading conversion rates for maximum energy harvest.</p>
+                    </div>
+
+                    <!-- Tech Card 2: Advanced Inverters -->
+                    <div class="tech-card">
+                        <div class="tech-icon-badge">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                <polyline points="9 17 9 12 15 12 15 7"></polyline>
+                            </svg>
+                        </div>
+                        <h4 class="tech-card-title">Advanced Inverters</h4>
+                        <p class="tech-card-desc">Smart grid integration and reliable power conversion.</p>
+                    </div>
+
+                    <!-- Tech Card 3: Battery Energy Storage -->
+                    <div class="tech-card">
+                        <div class="tech-icon-badge">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                                <line x1="6" y1="11" x2="6" y2="17"></line>
+                                <line x1="10" y1="14" x2="14" y2="14"></line>
+                                <line x1="18" y1="11" x2="18" y2="17"></line>
+                            </svg>
+                        </div>
+                        <h4 class="tech-card-title">Battery Energy Storage</h4>
+                        <p class="tech-card-desc">Reliable power backup and load shifting capabilities.</p>
+                    </div>
+
+                    <!-- Tech Card 4: IoT Based Monitoring -->
+                    <div class="tech-card">
+                        <div class="tech-icon-badge">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                                <line x1="8" y1="21" x2="16" y2="21"></line>
+                                <line x1="12" y1="17" x2="12" y2="21"></line>
+                            </svg>
+                        </div>
+                        <h4 class="tech-card-title">IoT Based Monitoring</h4>
+                        <p class="tech-card-desc">Real-time performance data and remote diagnostics.</p>
+                    </div>
+
+                    <!-- Tech Card 5: AI Energy Optimization -->
+                    <div class="tech-card">
+                        <div class="tech-icon-badge">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A5 5 0 0 0 8 8c0 1 .5 2.5 1.5 3.5.8.8 1.3 1.5 1.5 2.5h4z"></path>
+                                <line x1="9" y1="18" x2="15" y2="18"></line>
+                                <line x1="10" y1="22" x2="14" y2="22"></line>
+                            </svg>
+                        </div>
+                        <h4 class="tech-card-title">AI Energy Optimization</h4>
+                        <p class="tech-card-desc">Predictive algorithms for optimal energy management.</p>
+                    </div>
+
+                    <!-- Tech Card 6: Smart Sensors & Analytics -->
+                    <div class="tech-card">
+                        <div class="tech-icon-badge">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="18" y1="20" x2="18" y2="10"></line>
+                                <line x1="12" y1="20" x2="12" y2="4"></line>
+                                <line x1="6" y1="20" x2="6" y2="14"></line>
+                            </svg>
+                        </div>
+                        <h4 class="tech-card-title">Smart Sensors & Analytics</h4>
+                        <p class="tech-card-desc">Deep insights into consumption and production patterns.</p>
+                    </div>
+
+                    <!-- Tech Card 7: Predictive Maintenance -->
+                    <div class="tech-card">
+                        <div class="tech-icon-badge">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                        </div>
+                        <h4 class="tech-card-title">Predictive Maintenance</h4>
+                        <p class="tech-card-desc">Preventative care to ensure maximum system uptime.</p>
+                    </div>
+
+                    <!-- Tech Card 8: Digital Twin Technology -->
+                    <div class="tech-card">
+                        <div class="tech-icon-badge">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M17 2.1H3a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-14a2 2 0 0 0-2-2z"></path>
+                                <path d="M7 21v-8a4 4 0 0 1 8 0v8"></path>
+                            </svg>
+                        </div>
+                        <h4 class="tech-card-title">Digital Twin Technology</h4>
+                        <p class="tech-card-desc">Virtual modeling for performance simulation and testing.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="bottom-cta-section" id="contact">
+            <div class="container">
+                <div class="bottom-cta-card">
+                    <h2 class="cta-title">Ready to Switch to Green Energy?</h2>
+                    <p class="cta-desc">Contact our experts for a customized plan that fits your energy needs and budget.</p>
+                    <div class="cta-actions">
+                        <a href="contact.html" class="btn btn-primary">Request Consultation</a>
+                        <a href="contact.html" class="btn btn-secondary">Get Free Quote</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <img src="images/green logo.webp" alt="Stackly Renewable Energy Logo">
+                    </a>
+                    <p class="footer-desc">
+                        Leading the transition to a sustainable future through innovative renewable energy solutions for home and industry.
+                    </p>
+                    <div class="footer-socials">
+                        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+                        <a href="#" aria-label="X (Twitter)"><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l11.733 16h4.267l-11.733 -16z"></path><path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"></path></svg></a>
+                        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+                        <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="solutions.html">Solutions</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <li><a href="index.html#projects">Our Projects</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html#solar">Solar Installation</a></li>
+                        <li><a href="index.html#wind">Wind Power</a></li>
+                        <li><a href="index.html#services">Energy Audits</a></li>
+                        <li><a href="index.html#services">EV Charging</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Newsletter</h4>
+                    <p class="footer-desc">Stay updated with latest trends in renewable energy.</p>
+                    <form class="newsletter-form-inline" onsubmit="event.preventDefault();">
+                        <input type="email" placeholder="Email address" required>
+                        <button type="submit" class="submit-btn">
+                            <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Stackly Renewable Energy. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#privacy">Privacy Policy</a>
+                    <a href="#terms">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS script for tab switching functionality -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const sidebarItems = document.querySelectorAll('.solutions-sidebar-item');
+            const contentCards = document.querySelectorAll('.solutions-content-card');
+
+            sidebarItems.forEach(item => {
+                item.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    
+                    // Remove active from all sidebar items
+                    sidebarItems.forEach(i => i.classList.remove('active'));
+                    // Add active to clicked item
+                    item.classList.add('active');
+
+                    // Switch active content card
+                    const targetTabId = item.getAttribute('data-tab');
+                    contentCards.forEach(card => {
+                        if (card.id === targetTabId) {
+                            card.classList.add('active');
+                        } else {
+                            card.classList.remove('active');
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="validation.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

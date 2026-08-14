@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Stackly Renewable Energy</title>
+    <meta name="description" content="Learn more about Stackly Renewable Energy, our vision, leadership, and commitment to a sustainable future.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Preloader Overlay -->
+    <div id="preloader" style="position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background-color: #05261b; display: flex; flex-direction: column; align-items: center; justify-content: center; z-index: 999999; transition: opacity 0.6s ease, visibility 0.6s ease; opacity: 1; visibility: visible;">
+        <style>
+            @keyframes preloader-pulse {
+                0%, 100% { transform: scale(0.95); opacity: 0.8; filter: drop-shadow(0 0 8px rgba(16,185,129,0.3)); }
+                50% { transform: scale(1.05); opacity: 1; filter: drop-shadow(0 0 20px rgba(16,185,129,0.7)); }
+            }
+            .preloader-glow { animation: preloader-pulse 2s infinite ease-in-out; }
+            body.preloader-active { overflow: hidden !important; width: 100vw; height: 100vh; }
+        </style>
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 24px;">
+            <img src="images/green logo.webp" alt="Stackly Logo" class="preloader-glow" style="height: 48px;">
+            <div style="width: 160px; height: 3px; background: rgba(255,255,255,0.08); border-radius: 4px; overflow: hidden; position: relative;">
+                <div id="preloader-bar" style="width: 0%; height: 100%; background: #10b981; position: absolute; left: 0; top: 0; transition: width 0.15s ease;"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header class="site-header" id="header">
+        <div class="container header-container">
+            <a href="index.html" class="brand-logo">
+                <img src="images/green logo.webp" alt="Stackly Renewable Energy Logo" class="logo-img">
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link active">About Us</a></li>
+                    <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+                    <li class="nav-item"><a href="solutions.html" class="nav-link">Solutions</a></li>
+                    <li class="nav-item"><a href="industries.html" class="nav-link">Industries</a></li>
+                    <li class="nav-item"><a href="projects.html" class="nav-link">Projects</a></li>
+                    <li class="nav-item"><a href="resources.html" class="nav-link">Resources</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="nav-mobile-cta">
+                    <a href="login.html" class="btn btn-primary btn-full">Login</a>
+                </div>
+            </nav>
+
+            <div class="header-actions">
+                <button class="search-btn" id="searchToggle" aria-label="Search">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </button>
+                <a href="login.html" class="btn btn-primary btn-sm">Login</a>
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Search Modal Overlay -->
+    <div class="search-modal" id="searchModal">
+        <div class="search-modal-content">
+            <input type="text" placeholder="Search renewable solutions, services..." id="searchInput">
+            <button class="close-search" id="closeSearch">&times;</button>
+        </div>
+    </div>
+
+    <main>
+        <!-- About Hero Section -->
+        <section class="about-hero">
+            <div class="hero-bg-wrapper">
+                <img src="images/about hero.webp" alt="City Skyline" class="hero-bg-img">
+                <div class="hero-gradient-overlay" style="background: rgba(0,0,0,0.5);"></div>
+            </div>
+            <div class="container hero-container" style="align-items: center;">
+                <div class="hero-content">
+                    <h1 class="hero-title" style="margin-bottom: 0;">About Us</h1>
+                </div>
+            </div>
+        </section>
+
+        <!-- Vision Section -->
+        <section class="vision-section">
+            <div class="container vision-container">
+                <div class="vision-content">
+                    <h3 class="vision-tag">Our Vision</h3>
+                    <h2 class="vision-title">Powering a 100%<br>Renewable Future.</h2>
+                    <p class="vision-desc">
+                        At EcoFlow Energy, our goal is absolute. We are pioneering the infrastructure for a planet where energy is clean, infinite, and accessible to everyone. Through precision engineering and environmental stewardship, we're not just changing how we power our homes—we're changing our relationship with the Earth.
+                    </p>
+                </div>
+                <div class="vision-image">
+                    <img src="images/our vision.webp" alt="Worker maintaining solar panels">
+                </div>
+            </div>
+        </section>
+
+        <!-- Leadership Section -->
+        <section class="leadership-section">
+            <div class="container">
+                <div class="leadership-header">
+                    <h2 class="leadership-title">Visionary Leadership</h2>
+                    <p class="leadership-desc">Guided by experts in engineering, environmental science, and sustainable business, our team is dedicated to technical excellence and ethical innovation.</p>
+                </div>
+                
+                <div class="leadership-grid">
+                    <div class="leader-card">
+                        <img src="images/dr elena.webp" alt="Dr. Elena Thorne" class="leader-img">
+                        <h4 class="leader-name">Dr. Elena Thorne</h4>
+                        <p class="leader-role">CHIEF EXECUTIVE OFFICER</p>
+                        <p class="leader-bio">20+ years of experience in grid-scale energy transition and sustainable policy.</p>
+                    </div>
+                    <div class="leader-card">
+                        <img src="images/marcus vance.webp" alt="Marcus Vance" class="leader-img">
+                        <h4 class="leader-name">Marcus Vance</h4>
+                        <p class="leader-role">CHIEF TECHNOLOGY OFFICER</p>
+                        <p class="leader-bio">Architect of our proprietary smart grid AI and next-gen battery storage solutions.</p>
+                    </div>
+                    <div class="leader-card">
+                        <img src="images/sarah jenkins.webp" alt="Sarah Jenkins" class="leader-img">
+                        <h4 class="leader-name">Sarah Jenkins</h4>
+                        <p class="leader-role">LEAD SCIENTIST</p>
+                        <p class="leader-bio">Pioneering research in biodiversity-positive solar farm integration and carbon capture.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Planetary Stewardship Section (Copied from index) -->
+        <section class="stewardship-section">
+            <div class="container stewardship-container">
+                <div class="stewardship-content">
+                    <h2 class="stewardship-title">Planetary<br>Stewardship</h2>
+                    <p class="stewardship-desc">
+                        Sustainability isn't a department at EcoFlow; it's our DNA. Our 2023 Impact Report highlights a 45% reduction in carbon intensity for our manufacturing partners and the restoration of 500+ hectares of local ecosystems.
+                    </p>
+                    <div class="stewardship-actions">
+                        <a href="#impact" class="btn btn-primary btn-icon" style="background-color: #fff; color: var(--color-primary);">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right:8px;"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg> 2023 Impact Report
+                        </a>
+                        <a href="#methodology" class="btn btn-outline" style="border: 1px solid rgba(255,255,255,0.2); color: #fff;">Our Methodology</a>
+                    </div>
+                </div>
+                <div class="stewardship-stats">
+                    <div class="stewardship-stat-card">
+                        <div class="stat-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+                        </div>
+                        <div class="stat-val">100%</div>
+                        <div class="stat-label">Recyclable Components</div>
+                    </div>
+                    <div class="stewardship-stat-card">
+                        <div class="stat-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"></path></svg>
+                        </div>
+                        <div class="stat-val">-30%</div>
+                        <div class="stat-label">Water Usage Target</div>
+                    </div>
+                    <div class="stewardship-stat-card">
+                        <div class="stat-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><line x1="16" y1="21" x2="16" y2="15"></line><line x1="8" y1="21" x2="8" y2="15"></line><line x1="12" y1="21" x2="12" y2="11"></line><path d="M17 7V3a1 1 0 0 0-1-1H8a1 1 0 0 0-1 1v4"></path></svg>
+                        </div>
+                        <div class="stat-val">5GW</div>
+                        <div class="stat-label">Clean Energy Generated</div>
+                    </div>
+                    <div class="stewardship-stat-card">
+                        <div class="stat-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                        </div>
+                        <div class="stat-val">Global</div>
+                        <div class="stat-label">Operational Footprint</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- What Drives Us Section -->
+        <section class="drives-section">
+            <div class="container">
+                <div class="drives-header">
+                    <h2 class="drives-title">What Drives Us</h2>
+                    <div class="title-underline" style="margin: 0 auto;"></div>
+                </div>
+                
+                <div class="drives-grid">
+                    <div class="drive-card large" style="background-image: url('images/scalable information about page.webp');">
+                        <div class="drive-overlay"></div>
+                        <div class="drive-content">
+                            <h3>Scalable Innovation</h3>
+                            <p>We build technology that grows with humanity, ensuring that today's solutions are the foundation for tomorrow's progress.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="drive-card dark">
+                        <div class="drive-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                        </div>
+                        <div class="drive-content">
+                            <h3>Radical Integrity</h3>
+                            <p>Transparency at every link of our supply chain, from raw materials to local delivery.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="drive-card light" style="border-left: 4px solid var(--color-primary);">
+                        <div class="drive-content">
+                            <h3>People First</h3>
+                            <p>Empowering communities through localized energy grids and green workforce development.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="drive-card small-img">
+                        <div class="img-wrapper">
+                            <img src="images/eco hormonization about page.webp" alt="Small plant">
+                        </div>
+                        <div class="drive-content">
+                            <h3>Eco-Harmonization</h3>
+                            <p>Our designs don't just minimize harm—they actively participate in the restoration of native habitats through bio-integrated engineering.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="bottom-cta-section">
+            <div class="container">
+                <div class="bottom-cta-card">
+                    <h2 class="cta-title">Ready to Switch to Green Energy?</h2>
+                    <p class="cta-desc">Contact our experts for a customized plan that fits your energy needs and budget.</p>
+                    <div class="cta-actions">
+                        <a href="contact.html" class="btn btn-primary">Request Consultation</a>
+                        <a href="contact.html" class="btn btn-secondary">Get Free Quote</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <img src="images/green logo.webp" alt="Stackly Renewable Energy Logo">
+                    </a>
+                    <p class="footer-desc">
+                        Leading the transition to a sustainable future through innovative renewable energy solutions for home and industry.
+                    </p>
+                    <div class="footer-socials">
+                        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+                        <a href="#" aria-label="X (Twitter)"><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l11.733 16h4.267l-11.733 -16z"></path><path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"></path></svg></a>
+                        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+                        <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="solutions.html">Solutions</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <li><a href="index.html#projects">Our Projects</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html#solar">Solar Installation</a></li>
+                        <li><a href="index.html#wind">Wind Power</a></li>
+                        <li><a href="index.html#services">Energy Audits</a></li>
+                        <li><a href="index.html#services">EV Charging</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Newsletter</h4>
+                    <p class="footer-desc">Stay updated with latest trends in renewable energy.</p>
+                    <form class="newsletter-form-inline" onsubmit="event.preventDefault();">
+                        <input type="email" placeholder="Email address" required>
+                        <button type="submit" class="submit-btn">
+                            <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Stackly Renewable Energy. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#privacy">Privacy Policy</a>
+                    <a href="#terms">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="validation.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
