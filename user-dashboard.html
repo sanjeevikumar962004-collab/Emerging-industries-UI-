@@ -647,6 +647,22 @@
             .card-header { padding: 16px; }
             .card-body { padding: 16px; }
         }
+
+        @media (max-width: 360px) {
+            .page-content { padding: 10px 6px; }
+            .topbar { padding: 0 10px; }
+            .topbar-left h1 { font-size: 0.9rem; }
+            .card-header, .card-body { padding: 12px 10px; }
+            .stats-grid { gap: 10px; }
+            .billing-plan-info { flex-direction: column; gap: 10px; }
+            .billing-invoice-row { flex-direction: column; align-items: flex-start; gap: 6px; }
+            .form-grid { grid-template-columns: 1fr !important; }
+            .form-group { margin-bottom: 12px; }
+            .form-input { font-size: 0.82rem; padding: 8px 10px; width: 100%; box-sizing: border-box; }
+            .save-btn { width: 100%; text-align: center; justify-content: center; box-sizing: border-box; padding: 10px 14px; font-size: 0.82rem; }
+            .card { overflow: hidden; }
+            table { min-width: 480px; }
+        }
 </style>
 </head>
 <body>
@@ -735,10 +751,7 @@
             <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
             <span class="nav-label">Support</span>
         </a>
-        <a href="admin-dashboard.html" class="nav-item" id="nav-admin-link">
-            <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
-            <span class="nav-label">Admin View</span>
-        </a>
+        <!-- Admin View link removed: cross-role access not permitted -->
         <a href="login.html" class="nav-item" id="nav-logout" style="color: #ef4444;">
             <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
             <span class="nav-label">Logout</span>
@@ -747,9 +760,9 @@
 
     <div class="sidebar-footer">
         <div class="sidebar-user">
-            <div class="su-avatar">AK</div>
+            <div class="su-avatar">S</div>
             <div class="su-info" style="flex:1;">
-                <div class="su-name" id="sidebarUserName">Arjun Kumar</div>
+                <div class="su-name" id="sidebarUserName">Sanjeevi</div>
                 <div class="su-plan">&#9889; Enterprise Plan</div>
             </div>
             <a href="login.html" class="logout-icon-btn" id="sidebarLogoutBtn" title="Logout" style="color: rgba(255,255,255,0.6); padding: 6px; border-radius: 6px; display: flex; align-items: center; justify-content: center; text-decoration: none; transition: var(--transition);">
@@ -774,7 +787,7 @@
                 </svg>
             </button>
             <h1>My Dashboard</h1>
-            <span class="greeting-badge" id="timeGreeting">Good evening, Arjun!</span>
+            <span class="greeting-badge" id="timeGreeting">Good evening, Sanjeevi!</span>
         </div>
         <div class="topbar-right">
             <div class="plan-chip">&#9889; Enterprise</div>
@@ -798,7 +811,7 @@
         <div class="welcome-hero" id="welcomeHero">
             <div class="hero-left">
                 <div class="hero-greeting">Tuesday, August 12, 2026</div>
-                <div class="hero-name" id="heroWelcomeName">Welcome back, Arjun!</div>
+                <div class="hero-name" id="heroWelcomeName">Welcome back, Sanjeevi!</div>
                 <div class="hero-sub">Your solar panels generated <strong style="color:var(--accent)">142.8 kWh</strong> today — that's enough to power 14 homes. Keep it up!</div>
                 <div class="hero-pills">
                     <div class="hero-pill">&#9728;&#65039; 6.2 hrs sunshine today</div>
@@ -1478,6 +1491,68 @@
             </div>
         </div><!-- /section-projects-u -->
 
+        <!-- ===== SECTION: BILLING ===== -->
+        <div class="dash-section" id="section-billing">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:24px;flex-wrap:wrap;gap:12px">
+                <div><div style="font-size:1.4rem;font-weight:800;color:var(--text-main)">Billing</div><div style="font-size:0.83rem;color:var(--text-muted);margin-top:4px">Manage your plan and payment details</div></div>
+                <button class="save-btn">&#8593; Upgrade Plan</button>
+            </div>
+            <div class="stats-grid" style="margin-bottom:24px">
+                <div class="stat-card sc-green"><div class="stat-icon si-green">&#128176;</div><div class="stat-value">Pro</div><div class="stat-label">Current Plan</div><div class="stat-change change-up">&#9650; Active</div></div>
+                <div class="stat-card sc-blue"><div class="stat-icon si-blue">&#128197;</div><div class="stat-value">Sep 1</div><div class="stat-label">Next Billing Date</div><div class="stat-change">Monthly cycle</div></div>
+                <div class="stat-card sc-orange"><div class="stat-icon si-orange">&#9889;</div><div class="stat-value">$149</div><div class="stat-label">Monthly Charge</div><div class="stat-change change-up">&#9650; Stable</div></div>
+                <div class="stat-card sc-teal"><div class="stat-icon si-teal">&#127807;</div><div class="stat-value">$1,547</div><div class="stat-label">Total Saved (YTD)</div><div class="stat-change change-up">&#9650; Energy credits</div></div>
+            </div>
+            <div class="card" style="margin-bottom:20px">
+                <div class="card-header"><div><div class="card-title">Current Plan</div><div class="card-subtitle">Your active subscription details</div></div></div>
+                <div class="card-body">
+                    <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;padding:16px;background:rgba(16,185,129,0.06);border-radius:12px;margin-bottom:20px">
+                        <div>
+                            <div style="font-size:1.1rem;font-weight:800;color:var(--text-main)">Pro Plan <span style="background:rgba(16,185,129,0.15);color:var(--accent);font-size:0.72rem;font-weight:700;padding:3px 10px;border-radius:20px;margin-left:8px">Active</span></div>
+                            <div style="font-size:0.83rem;color:var(--text-muted);margin-top:4px">Up to 5 projects · 500 kW capacity · Priority support</div>
+                        </div>
+                        <div style="text-align:right">
+                            <div style="font-size:1.6rem;font-weight:900;color:var(--accent)">$149<span style="font-size:0.85rem;font-weight:500;color:var(--text-muted)">/mo</span></div>
+                            <div style="font-size:0.75rem;color:var(--text-muted)">Billed monthly · Next: Sep 1, 2026</div>
+                        </div>
+                    </div>
+                    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px;margin-bottom:20px">
+                        <div style="padding:14px;border:1px solid var(--border);border-radius:10px;text-align:center">
+                            <div style="font-size:0.72rem;color:var(--text-muted);margin-bottom:6px;text-transform:uppercase;letter-spacing:0.05em">Projects</div>
+                            <div style="font-size:1.1rem;font-weight:700;color:var(--text-main)">3 / 5</div>
+                            <div style="height:4px;background:var(--border);border-radius:4px;margin-top:8px"><div style="width:60%;height:100%;background:var(--accent);border-radius:4px"></div></div>
+                        </div>
+                        <div style="padding:14px;border:1px solid var(--border);border-radius:10px;text-align:center">
+                            <div style="font-size:0.72rem;color:var(--text-muted);margin-bottom:6px;text-transform:uppercase;letter-spacing:0.05em">Capacity</div>
+                            <div style="font-size:1.1rem;font-weight:700;color:var(--text-main)">142 / 500 kW</div>
+                            <div style="height:4px;background:var(--border);border-radius:4px;margin-top:8px"><div style="width:28%;height:100%;background:var(--accent);border-radius:4px"></div></div>
+                        </div>
+                        <div style="padding:14px;border:1px solid var(--border);border-radius:10px;text-align:center">
+                            <div style="font-size:0.72rem;color:var(--text-muted);margin-bottom:6px;text-transform:uppercase;letter-spacing:0.05em">API Calls</div>
+                            <div style="font-size:1.1rem;font-weight:700;color:var(--text-main)">8.4k / 50k</div>
+                            <div style="height:4px;background:var(--border);border-radius:4px;margin-top:8px"><div style="width:17%;height:100%;background:var(--blue);border-radius:4px"></div></div>
+                        </div>
+                    </div>
+                    <div style="display:flex;gap:10px;flex-wrap:wrap">
+                        <button class="save-btn">&#8593; Upgrade to Enterprise</button>
+                        <button class="save-btn" style="background:#fff;color:var(--text-muted);border:1px solid var(--border)">Cancel Plan</button>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-header"><div><div class="card-title">Payment Method</div><div class="card-subtitle">Saved cards on file</div></div><button class="save-btn" style="font-size:0.8rem">&#43; Add Card</button></div>
+                <div class="card-body">
+                    <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:16px;border:1px solid var(--accent);border-radius:12px;margin-bottom:12px;background:rgba(16,185,129,0.04)">
+                        <div style="display:flex;align-items:center;gap:12px">
+                            <div style="width:44px;height:28px;border-radius:6px;background:#1a1f71;display:flex;align-items:center;justify-content:center;color:#fff;font-size:0.65rem;font-weight:900;letter-spacing:-0.5px">VISA</div>
+                            <div><div style="font-size:0.88rem;font-weight:600;color:var(--text-main)">•••• •••• •••• 4242</div><div style="font-size:0.75rem;color:var(--text-muted)">Expires 09/27 · Default</div></div>
+                        </div>
+                        <span style="background:rgba(16,185,129,0.12);color:var(--accent);font-size:0.72rem;font-weight:700;padding:3px 10px;border-radius:20px">Default</span>
+                    </div>
+                </div>
+            </div>
+        </div><!-- /section-billing -->
+
         <!-- ===== SECTION: TRANSACTIONS ===== -->
         <div class="dash-section" id="section-transactions">
             <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:24px">
@@ -1638,10 +1713,10 @@
         <!-- ===== SECTION: PROFILE ===== -->
         <div class="dash-section" id="section-profile">
             <div class="profile-hero">
-                <div class="profile-avatar-lg">AK</div>
+                <div class="profile-avatar-lg">S</div>
                 <div class="profile-meta">
-                    <h2>Arjun Kumar</h2>
-                    <p><span id="profileEmailDisplay">arjun.kumar@stackly.energy</span> &middot; Member since January 2024</p>
+                    <h2 id="profileNameHeading">Sanjeevi</h2>
+                    <p><span id="profileEmailDisplay">sanjeevi@thestackly.com</span> &middot; Member since January 2024</p>
                     <div class="profile-chips">
                         <span class="profile-chip">&#9889; Enterprise Plan</span>
                         <span class="profile-chip">&#127942; A+ Energy Score</span>
@@ -1655,9 +1730,9 @@
                     <div class="card-header"><div><div class="card-title">Personal Information</div><div class="card-subtitle">Update your details below</div></div></div>
                     <div class="card-body">
                         <div class="form-grid">
-                            <div class="form-group"><label class="form-label">First Name</label><input class="form-input" type="text" id="profileFirstName" value="Arjun" aria-label="First Name"></div>
-                            <div class="form-group"><label class="form-label">Last Name</label><input class="form-input" type="text" id="profileLastName" value="Kumar" aria-label="Last Name"></div>
-                            <div class="form-group"><label class="form-label">Email Address</label><input class="form-input" type="email" id="profileEmailInput" value="arjun.kumar@stackly.energy" aria-label="Email"></div>
+                            <div class="form-group"><label class="form-label">First Name</label><input class="form-input" type="text" id="profileFirstName" value="Sanjeevi" aria-label="First Name"></div>
+                            <div class="form-group"><label class="form-label">Last Name</label><input class="form-input" type="text" id="profileLastName" value="" placeholder="Last Name" aria-label="Last Name"></div>
+                            <div class="form-group"><label class="form-label">Email Address</label><input class="form-input" type="email" id="profileEmailInput" value="sanjeevi@thestackly.com" aria-label="Email"></div>
                             <div class="form-group"><label class="form-label">Phone Number</label><input class="form-input" type="tel" id="profilePhone" value="+91 98765 43210" aria-label="Phone"></div>
                             <div class="form-group"><label class="form-label">Location</label><input class="form-input" type="text" id="profileLocation" value="Jodhpur, Rajasthan, India" aria-label="Location"></div>
                             <div class="form-group"><label class="form-label">Time Zone</label><input class="form-input" type="text" id="profileTimeZone" value="IST (UTC+5:30)" aria-label="Time Zone"></div>
@@ -1727,15 +1802,14 @@
         'nav-usage':          { id: 'section-usage',         title: 'Energy Usage' },
         'nav-devices':        { id: 'section-devices',       title: 'My Devices' },
         'nav-projects-u':     { id: 'section-projects-u',    title: 'My Projects' },
-        'nav-billing':        { id: 'section-overview',      title: 'Billing' },
+        'nav-billing':        { id: 'section-billing',       title: 'Billing' },
         'nav-transactions':   { id: 'section-transactions',  title: 'Transactions' },
         'nav-savings':        { id: 'section-savings',       title: 'Savings' },
         'nav-impact':         { id: 'section-impact',        title: 'Green Impact' },
         'nav-tips':           { id: 'section-tips',          title: 'Smart Tips' },
         'nav-notifications':  { id: 'section-notifications', title: 'Notifications' },
         'nav-profile':        { id: 'section-profile',       title: 'My Profile' },
-        'nav-support':        { id: 'section-support',       title: 'Support' },
-        'nav-admin-link':     { id: null,                    title: 'Admin View' }
+        'nav-support':        { id: 'section-support',       title: 'Support' }
     };
 
     function showSection(navId) {
@@ -1839,7 +1913,34 @@
     // Save profile button
     const saveProfileBtn = document.getElementById('saveProfileBtn');
     if (saveProfileBtn) saveProfileBtn.addEventListener('click', function() {
-        this.textContent = '&#10003; Saved!';
+        const fn = (document.getElementById('profileFirstName').value || '').trim();
+        const ln = (document.getElementById('profileLastName').value || '').trim();
+        const em = (document.getElementById('profileEmailInput').value || '').trim();
+        const fullName = (fn + ' ' + ln).trim() || 'Sanjeevi';
+        
+        const h2 = document.getElementById('profileNameHeading');
+        if (h2) h2.textContent = fullName;
+        
+        const emailDisp = document.getElementById('profileEmailDisplay');
+        if (emailDisp) emailDisp.textContent = em;
+        
+        const sideName = document.getElementById('sidebarUserName');
+        if (sideName) sideName.textContent = fullName;
+
+        const heroName = document.getElementById('heroWelcomeName');
+        if (heroName) heroName.textContent = 'Welcome back, ' + (fn || fullName) + '!';
+
+        const timeGreet = document.getElementById('timeGreeting');
+        if (timeGreet) {
+            const h = new Date().getHours();
+            const g = h < 12 ? 'Good morning' : h < 18 ? 'Good afternoon' : 'Good evening';
+            timeGreet.textContent = g + ', ' + (fn || fullName) + '!';
+        }
+
+        const initials = ((fn ? fn[0] : '') + (ln ? ln[0] : '')).toUpperCase() || 'S';
+        document.querySelectorAll('.profile-avatar-lg, .su-avatar').forEach(el => el.textContent = initials);
+
+        this.textContent = '✓ Saved!';
         this.style.background = '#065F46';
         setTimeout(() => { this.textContent = 'Save Changes'; this.style.background = ''; }, 2000);
     });
@@ -1847,7 +1948,7 @@
     // Save password button
     const savePasswordBtn = document.getElementById('savePasswordBtn');
     if (savePasswordBtn) savePasswordBtn.addEventListener('click', function() {
-        this.textContent = '&#10003; Password Updated!';
+        this.textContent = '✓ Password Updated!';
         this.style.background = '#065F46';
         setTimeout(() => { this.textContent = 'Update Password'; this.style.background = ''; }, 2000);
     });
@@ -1855,9 +1956,9 @@
     // Submit ticket button
     const submitTicketBtn = document.getElementById('submitTicketBtn');
     if (submitTicketBtn) submitTicketBtn.addEventListener('click', function() {
-        this.textContent = '&#10003; Ticket Submitted!';
+        this.textContent = '✓ Ticket Submitted!';
         this.style.background = '#065F46';
-        setTimeout(() => { this.textContent = 'Submit Ticket &#8594;'; this.style.background = ''; }, 2500);
+        setTimeout(() => { this.textContent = 'Submit Ticket →'; this.style.background = ''; }, 2500);
     });
 
     // Animate goal bars on load
@@ -1872,7 +1973,8 @@
     // Greeting
     const hour = new Date().getHours();
     const greeting = hour < 12 ? 'Good morning' : hour < 18 ? 'Good afternoon' : 'Good evening';
-    document.getElementById('timeGreeting').textContent = greeting + ', Arjun!';
+    const initFn = (document.getElementById('profileFirstName')?.value || 'Sanjeevi').trim();
+    document.getElementById('timeGreeting').textContent = greeting + ', ' + initFn + '!';
 
     // Referral copy
     document.getElementById('refCopyBtn').addEventListener('click', function() {

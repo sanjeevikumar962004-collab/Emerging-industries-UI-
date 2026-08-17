@@ -609,6 +609,43 @@
             .card-header { padding: 16px; }
             .card-body { padding: 16px; }
         }
+
+        @media (max-width: 480px) {
+            .api-key-row {
+                flex-direction: column !important;
+                align-items: stretch !important;
+            }
+            .api-key-row .save-btn {
+                width: 100% !important;
+                white-space: normal !important;
+                text-align: center;
+            }
+            .toggle-row {
+                gap: 10px;
+            }
+            .toggle-info {
+                flex: 1;
+                min-width: 0;
+                word-break: break-word;
+            }
+        }
+
+        @media (max-width: 360px) {
+            .page-content { padding: 10px 6px; }
+            .topbar { padding: 0 10px; }
+            .topbar-left h1 { font-size: 0.9rem; }
+            .card-header, .card-body { padding: 12px 10px; }
+            .stats-grid { gap: 10px; }
+            .device-health-grid { grid-template-columns: 1fr !important; }
+            .settings-grid { grid-template-columns: 1fr !important; gap: 12px; }
+            .form-group { margin-bottom: 12px; }
+            .form-input { font-size: 0.82rem; padding: 8px 10px; width: 100%; box-sizing: border-box; text-overflow: ellipsis; }
+            .save-btn { width: 100%; text-align: center; justify-content: center; box-sizing: border-box; padding: 10px 14px; font-size: 0.82rem; }
+            .toggle-info .toggle-label { font-size: 0.8rem; }
+            .toggle-info .toggle-desc { font-size: 0.7rem; }
+            .card { overflow: hidden; }
+            table { min-width: 480px; }
+        }
     </style>
 </head>
 <body>
@@ -694,10 +731,7 @@
             <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
             <span class="nav-label">Settings</span>
         </a>
-        <a href="user-dashboard.html" class="nav-item" id="nav-userdash">
-            <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.58-7 8-7s8 3 8 7"/></svg>
-            <span class="nav-label">User Dashboard</span>
-        </a>
+        <!-- User Dashboard link removed: cross-role access not permitted -->
         <a href="login.html" class="nav-item" id="nav-logout-admin" style="color: #ef4444;">
             <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
             <span class="nav-label">Logout</span>
@@ -1316,6 +1350,88 @@
             </div>
         </div><!-- /section-notif-admin -->
 
+        <!-- ===== SECTION: BILLING (ADMIN) ===== -->
+        <div class="dash-section" id="section-billing">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:24px;flex-wrap:wrap;gap:12px">
+                <div><div style="font-size:1.4rem;font-weight:800;color:var(--text-main)">Billing</div><div style="font-size:0.83rem;color:var(--text-muted);margin-top:4px">Platform-wide subscription and billing overview</div></div>
+                <button class="save-btn">&#11015; Export Invoices</button>
+            </div>
+            <div class="stats-grid" style="margin-bottom:24px">
+                <div class="stat-card sc-green"><div class="stat-icon si-green">&#128176;</div><div class="stat-value">8,742</div><div class="stat-label">Active Subscriptions</div><div class="stat-change change-up">&#9650; +847 this month</div></div>
+                <div class="stat-card sc-blue"><div class="stat-icon si-blue">&#128197;</div><div class="stat-value">$284K</div><div class="stat-label">MRR (Aug 2026)</div><div class="stat-change change-up">&#9650; +9.2% vs Jul</div></div>
+                <div class="stat-card sc-orange"><div class="stat-icon si-orange">&#9888;&#65039;</div><div class="stat-value">63</div><div class="stat-label">Overdue Invoices</div><div class="stat-change change-down">&#9660; Needs attention</div></div>
+                <div class="stat-card sc-teal"><div class="stat-icon si-teal">&#9650;</div><div class="stat-value">$848K</div><div class="stat-label">Q3 YTD Revenue</div><div class="stat-change change-up">&#9650; On target</div></div>
+            </div>
+            <div class="card">
+                <div class="card-header"><div><div class="card-title">Plan Distribution</div><div class="card-subtitle">Active users by plan tier</div></div></div>
+                <div class="card-body" style="padding:0">
+                    <div style="padding:16px 24px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;border-bottom:1px solid var(--border)">
+                        <div style="display:flex;align-items:center;gap:12px"><div style="width:12px;height:12px;border-radius:50%;background:var(--accent)"></div><div style="font-size:0.88rem;font-weight:600;color:var(--text-main)">Enterprise</div></div>
+                        <div style="display:flex;align-items:center;gap:16px"><span style="font-size:0.88rem;font-weight:700;color:var(--text-main)">2,418 users</span><span style="background:rgba(16,185,129,0.1);color:var(--accent);font-size:0.72rem;font-weight:700;padding:3px 10px;border-radius:20px">$249/mo</span></div>
+                    </div>
+                    <div style="padding:16px 24px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;border-bottom:1px solid var(--border)">
+                        <div style="display:flex;align-items:center;gap:12px"><div style="width:12px;height:12px;border-radius:50%;background:var(--blue)"></div><div style="font-size:0.88rem;font-weight:600;color:var(--text-main)">Pro</div></div>
+                        <div style="display:flex;align-items:center;gap:16px"><span style="font-size:0.88rem;font-weight:700;color:var(--text-main)">4,194 users</span><span style="background:rgba(59,130,246,0.1);color:var(--blue);font-size:0.72rem;font-weight:700;padding:3px 10px;border-radius:20px">$149/mo</span></div>
+                    </div>
+                    <div style="padding:16px 24px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px">
+                        <div style="display:flex;align-items:center;gap:12px"><div style="width:12px;height:12px;border-radius:50%;background:var(--text-muted)"></div><div style="font-size:0.88rem;font-weight:600;color:var(--text-main)">Starter</div></div>
+                        <div style="display:flex;align-items:center;gap:16px"><span style="font-size:0.88rem;font-weight:700;color:var(--text-main)">2,130 users</span><span style="background:var(--page-bg);color:var(--text-muted);font-size:0.72rem;font-weight:700;padding:3px 10px;border-radius:20px">$49/mo</span></div>
+                    </div>
+                </div>
+            </div>
+        </div><!-- /section-billing -->
+
+        <!-- ===== SECTION: REVENUE (ADMIN) ===== -->
+        <div class="dash-section" id="section-revenue">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:24px;flex-wrap:wrap;gap:12px">
+                <div><div style="font-size:1.4rem;font-weight:800;color:var(--text-main)">Revenue</div><div style="font-size:0.83rem;color:var(--text-muted);margin-top:4px">Platform financial performance · Aug 2026</div></div>
+                <button class="save-btn">&#11015; Export CSV</button>
+            </div>
+            <div class="stats-grid" style="margin-bottom:24px">
+                <div class="stat-card sc-green"><div class="stat-icon si-green">&#9650;</div><div class="stat-value">$284K</div><div class="stat-label">Monthly Revenue</div><div class="stat-change change-up">&#9650; +9.2% MoM</div></div>
+                <div class="stat-card sc-blue"><div class="stat-icon si-blue">&#128176;</div><div class="stat-value">$848K</div><div class="stat-label">Q3 YTD Revenue</div><div class="stat-change change-up">&#9650; On target</div></div>
+                <div class="stat-card sc-orange"><div class="stat-icon si-orange">&#127942;</div><div class="stat-value">$2.9M</div><div class="stat-label">Projected ARR</div><div class="stat-change change-up">&#9650; +18% YoY</div></div>
+                <div class="stat-card sc-teal"><div class="stat-icon si-teal">&#128200;</div><div class="stat-value">$32</div><div class="stat-label">Avg Revenue / User</div><div class="stat-change change-up">&#9650; +$4 vs Jul</div></div>
+            </div>
+            <div class="card">
+                <div class="card-header"><div><div class="card-title">Monthly Revenue Trend</div><div class="card-subtitle">Last 6 months</div></div></div>
+                <div class="card-body">
+                    <div style="display:flex;flex-direction:column;gap:12px">
+                        <div style="display:flex;align-items:center;gap:12px"><div style="width:48px;font-size:0.75rem;color:var(--text-muted);flex-shrink:0">Mar</div><div style="flex:1;height:10px;background:var(--border);border-radius:6px"><div style="width:54%;height:100%;background:linear-gradient(90deg,var(--accent),#6EE7B7);border-radius:6px"></div></div><div style="width:48px;text-align:right;font-size:0.82rem;font-weight:700;color:var(--text-main)">$195K</div></div>
+                        <div style="display:flex;align-items:center;gap:12px"><div style="width:48px;font-size:0.75rem;color:var(--text-muted);flex-shrink:0">Apr</div><div style="flex:1;height:10px;background:var(--border);border-radius:6px"><div style="width:62%;height:100%;background:linear-gradient(90deg,var(--accent),#6EE7B7);border-radius:6px"></div></div><div style="width:48px;text-align:right;font-size:0.82rem;font-weight:700;color:var(--text-main)">$218K</div></div>
+                        <div style="display:flex;align-items:center;gap:12px"><div style="width:48px;font-size:0.75rem;color:var(--text-muted);flex-shrink:0">May</div><div style="flex:1;height:10px;background:var(--border);border-radius:6px"><div style="width:67%;height:100%;background:linear-gradient(90deg,var(--accent),#6EE7B7);border-radius:6px"></div></div><div style="width:48px;text-align:right;font-size:0.82rem;font-weight:700;color:var(--text-main)">$238K</div></div>
+                        <div style="display:flex;align-items:center;gap:12px"><div style="width:48px;font-size:0.75rem;color:var(--text-muted);flex-shrink:0">Jun</div><div style="flex:1;height:10px;background:var(--border);border-radius:6px"><div style="width:71%;height:100%;background:linear-gradient(90deg,var(--accent),#6EE7B7);border-radius:6px"></div></div><div style="width:48px;text-align:right;font-size:0.82rem;font-weight:700;color:var(--text-main)">$252K</div></div>
+                        <div style="display:flex;align-items:center;gap:12px"><div style="width:48px;font-size:0.75rem;color:var(--text-muted);flex-shrink:0">Jul</div><div style="flex:1;height:10px;background:var(--border);border-radius:6px"><div style="width:74%;height:100%;background:linear-gradient(90deg,var(--accent),#6EE7B7);border-radius:6px"></div></div><div style="width:48px;text-align:right;font-size:0.82rem;font-weight:700;color:var(--text-main)">$260K</div></div>
+                        <div style="display:flex;align-items:center;gap:12px"><div style="width:48px;font-size:0.75rem;color:var(--text-muted);flex-shrink:0">Aug</div><div style="flex:1;height:10px;background:var(--border);border-radius:6px"><div style="width:80%;height:100%;background:linear-gradient(90deg,var(--accent),#6EE7B7);border-radius:6px"></div></div><div style="width:48px;text-align:right;font-size:0.82rem;font-weight:700;color:var(--accent)">$284K</div></div>
+                    </div>
+                </div>
+            </div>
+        </div><!-- /section-revenue -->
+
+        <!-- ===== SECTION: ALERTS (ADMIN) ===== -->
+        <div class="dash-section" id="section-alerts">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:24px;flex-wrap:wrap;gap:12px">
+                <div><div style="font-size:1.4rem;font-weight:800;color:var(--text-main)">Alerts</div><div style="font-size:0.83rem;color:var(--text-muted);margin-top:4px">7 active system alerts · Platform health</div></div>
+                <button class="save-btn" style="background:#fff;color:var(--text-muted);border:1px solid var(--border);font-size:0.82rem" id="adminAlertsMarkReadBtn">Mark All Resolved</button>
+            </div>
+            <div class="stats-grid" style="margin-bottom:24px">
+                <div class="stat-card" style="border-left:4px solid var(--red)"><div class="stat-icon" style="background:rgba(239,68,68,0.1);color:var(--red)">&#128308;</div><div class="stat-value" style="color:var(--red)">2</div><div class="stat-label">Critical Alerts</div><div class="stat-change" style="color:var(--red)">Immediate action</div></div>
+                <div class="stat-card" style="border-left:4px solid var(--orange)"><div class="stat-icon" style="background:rgba(245,158,11,0.1);color:var(--orange)">&#9888;&#65039;</div><div class="stat-value" style="color:var(--orange)">5</div><div class="stat-label">Warnings</div><div class="stat-change" style="color:var(--orange)">Within 7 days</div></div>
+                <div class="stat-card sc-green"><div class="stat-icon si-green">&#10003;</div><div class="stat-value">1,218</div><div class="stat-label">Nodes Healthy</div><div class="stat-change change-up">&#9650; 96.4% uptime</div></div>
+                <div class="stat-card sc-blue"><div class="stat-icon si-blue">&#128336;</div><div class="stat-value">4h 18m</div><div class="stat-label">Longest Outage</div><div class="stat-change change-down">S-0823 offline</div></div>
+            </div>
+            <div class="card">
+                <div class="card-header"><div><div class="card-title">Active System Alerts</div><div class="card-subtitle">Sorted by severity</div></div><span style="background:rgba(239,68,68,0.1);color:var(--red);font-size:0.78rem;font-weight:700;padding:6px 14px;border-radius:20px">7 Active</span></div>
+                <div class="card-body" style="padding:0">
+                    <div style="padding:16px 24px;display:flex;align-items:flex-start;gap:14px;border-bottom:1px solid var(--border);background:rgba(239,68,68,0.03)"><div style="width:40px;height:40px;border-radius:12px;background:rgba(239,68,68,0.1);display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0">&#128308;</div><div style="flex:1;min-width:0"><div style="font-size:0.88rem;font-weight:700;color:var(--text-main);margin-bottom:4px">Node Offline: Solar Array S-0823</div><div style="font-size:0.78rem;color:var(--text-muted)">Abuja Community Plant · No heartbeat for 4h 18m · Auto-dispatch initiated</div><div style="font-size:0.72rem;color:var(--text-light);margin-top:4px">Just now</div></div><span style="background:rgba(239,68,68,0.1);color:var(--red);font-size:0.72rem;font-weight:700;padding:4px 10px;border-radius:20px;flex-shrink:0">Critical</span></div>
+                    <div style="padding:16px 24px;display:flex;align-items:flex-start;gap:14px;border-bottom:1px solid var(--border);background:rgba(239,68,68,0.03)"><div style="width:40px;height:40px;border-radius:12px;background:rgba(239,68,68,0.1);display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0">&#128308;</div><div style="flex:1;min-width:0"><div style="font-size:0.88rem;font-weight:700;color:var(--text-main);margin-bottom:4px">Threshold Breach: Node B-Zone-14 Over-voltage</div><div style="font-size:0.78rem;color:var(--text-muted)">Thar Solar Farm Alpha · Voltage 242V sustained for 22min (limit: 235V)</div><div style="font-size:0.72rem;color:var(--text-light);margin-top:4px">38 min ago</div></div><span style="background:rgba(239,68,68,0.1);color:var(--red);font-size:0.72rem;font-weight:700;padding:4px 10px;border-radius:20px;flex-shrink:0">Critical</span></div>
+                    <div style="padding:16px 24px;display:flex;align-items:flex-start;gap:14px;border-bottom:1px solid var(--border)"><div style="width:40px;height:40px;border-radius:12px;background:rgba(245,158,11,0.1);display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0">&#9888;&#65039;</div><div style="flex:1;min-width:0"><div style="font-size:0.88rem;font-weight:700;color:var(--text-main);margin-bottom:4px">Vibration Warning: Wind Turbine #A-2014</div><div style="font-size:0.78rem;color:var(--text-muted)">Gulf Wind Park #3 · Bearing vibration 2.8mm/s (threshold 2.5mm/s) · Schedule maintenance</div><div style="font-size:0.72rem;color:var(--text-light);margin-top:4px">12 min ago</div></div><span style="background:rgba(245,158,11,0.1);color:var(--orange);font-size:0.72rem;font-weight:700;padding:4px 10px;border-radius:20px;flex-shrink:0">Warning</span></div>
+                    <div style="padding:16px 24px;display:flex;align-items:flex-start;gap:14px;border-bottom:1px solid var(--border)"><div style="width:40px;height:40px;border-radius:12px;background:rgba(245,158,11,0.1);display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0">&#128267;</div><div style="flex:1;min-width:0"><div style="font-size:0.88rem;font-weight:700;color:var(--text-main);margin-bottom:4px">Battery End-of-Life: Pack B-1102</div><div style="font-size:0.78rem;color:var(--text-muted)">Thar Solar Farm · Cycle count 2,980/3,000 — replacement recommended within 30 days</div><div style="font-size:0.72rem;color:var(--text-light);margin-top:4px">2 hr ago</div></div><span style="background:rgba(245,158,11,0.1);color:var(--orange);font-size:0.72rem;font-weight:700;padding:4px 10px;border-radius:20px;flex-shrink:0">Warning</span></div>
+                    <div style="padding:16px 24px;display:flex;align-items:flex-start;gap:14px"><div style="width:40px;height:40px;border-radius:12px;background:rgba(245,158,11,0.1);display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0">&#9728;&#65039;</div><div style="flex:1;min-width:0"><div style="font-size:0.88rem;font-weight:700;color:var(--text-main);margin-bottom:4px">Panel Efficiency Drop: Array P-0291</div><div style="font-size:0.78rem;color:var(--text-muted)">Mekong Delta Solar · Efficiency dropped to 81% (baseline 94%) · Likely soiling or shading</div><div style="font-size:0.72rem;color:var(--text-light);margin-top:4px">6 hr ago</div></div><span style="background:rgba(245,158,11,0.1);color:var(--orange);font-size:0.72rem;font-weight:700;padding:4px 10px;border-radius:20px;flex-shrink:0">Warning</span></div>
+                </div>
+            </div>
+        </div><!-- /section-alerts -->
+
         <!-- ===== SECTION: SETTINGS ===== -->
         <div class="dash-section" id="section-settings">
             <div style="margin-bottom:24px"><div style="font-size:1.4rem;font-weight:800;color:var(--text-main)">Platform Settings</div><div style="font-size:0.83rem;color:var(--text-muted);margin-top:4px">Configure admin account and system preferences</div></div>
@@ -1344,7 +1460,7 @@
             <div class="card">
                 <div class="card-header"><div><div class="card-title">API Configuration</div><div class="card-subtitle">Platform integration keys</div></div></div>
                 <div class="card-body">
-                    <div class="form-group"><label class="form-label">Production API Key</label><div style="display:flex;gap:8px"><input class="form-input" type="text" value="sk-prod-••••••••••••••••••••••••••••••8k4z" readonly style="flex:1;font-family:monospace" aria-label="API Key"><button class="save-btn" style="white-space:nowrap" id="regenKeyBtn">Regenerate</button></div></div>
+                    <div class="form-group"><label class="form-label">Production API Key</label><div class="api-key-row" style="display:flex;gap:8px"><input class="form-input" type="text" value="sk-prod-••••••••••••••••••••••••••••••8k4z" readonly style="flex:1;font-family:monospace" aria-label="API Key"><button class="save-btn" style="white-space:nowrap" id="regenKeyBtn">Regenerate</button></div></div>
                     <div class="form-group"><label class="form-label">Webhook URL</label><input class="form-input" type="text" id="settingsWebhookUrl" value="https://stackly.energy/api/v2/webhook" aria-label="Webhook URL"></div>
                     <div class="form-group"><label class="form-label">Rate Limit (req/min)</label><input class="form-input" type="number" id="settingsRateLimit" value="1000" aria-label="Rate limit"></div>
                     <button class="save-btn" id="saveApiBtn">Save API Settings</button>
@@ -1366,8 +1482,10 @@
         'nav-devices':      { id: 'section-devices-admin', title: 'Device Management' },
         'nav-reports':      { id: 'section-reports',       title: 'Reports' },
         'nav-notif':        { id: 'section-notif-admin',   title: 'Notifications' },
-        'nav-settings':     { id: 'section-settings',      title: 'Settings' },
-        'nav-user-link':    { id: null,                    title: 'User View' }
+        'nav-billing':      { id: 'section-billing',       title: 'Billing' },
+        'nav-revenue':      { id: 'section-revenue',       title: 'Revenue' },
+        'nav-alerts':       { id: 'section-alerts',        title: 'Alerts' },
+        'nav-settings':     { id: 'section-settings',      title: 'Settings' }
     };
 
     function showAdminSection(navId) {
